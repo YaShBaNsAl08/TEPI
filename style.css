@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+}
+
+.intro {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.typing {
+    border-right: 3px solid #fff;
+    white-space: nowrap;
+    display: inline-block;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    50% {
+        border-color: #fff;
+    }
+
+    51%,
+    100% {
+        border-color: transparent;
+    }
+}
